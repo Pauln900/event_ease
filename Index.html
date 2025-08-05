@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventEase - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6fb; /* Light background for brand balance */
+      color: #333;
+    }
+
+    header {
+      background-color: #0047AB; /* Branded blue */
+      padding: 1rem;
+      text-align: left;
+      font-size: 2rem;
+      font-weight: bold;
+      color: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      background-color: #ffffff;
+      padding: 0.5rem;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      color: #0047AB;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.3rem 0.6rem;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #e6f0ff;
+    }
+
+    .hero {
+      padding: 4rem 1rem 2rem;
+      text-align: center;
+      background: url('https://www.transparenttextures.com/patterns/cubes.png'), linear-gradient(to right, #ffffff, #f4f6fb);
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      color: #0047AB;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      color: #555;
+    }
+
+    .cta-btn {
+      background-color: #0047AB;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .cta-btn:hover {
+      background-color: #003b8a;
+    }
+
+    .events {
+      padding: 2rem 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      background-color: white;
+    }
+
+    .event-card {
+      background-color: #f9f9f9;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .event-card h3 {
+      margin-top: 0;
+      color: #0047AB;
+    }
+
+    .event-card p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    @media (max-width: 500px) {
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+      .cta-btn {
+        font-size: 0.9rem;
+        padding: 0.6rem 1rem;
+      }
+    }
+  </style>
+</head> 
+<body><!-- Stylish EventEase Header -->
+<header style="
+  background: linear-gradient(to right, #0047AB, #0066CC);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 1000;
+">
+  <h1 style="
+    margin: 0;
+    font-size: 28px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 1px;
+  ">
+    🎉 EventEase
+  </h1>
+  <p style="margin: 5px 0 0; font-size: 14px; opacity: 0.9;">
+    Your Smart Event Experience
+  </p>
+</header>
+
+
+
+  <div style="text-align: center; margin-top: 30px;">
+  <a href="login.html">
+    <button style="background-color: #0047AB; color: white; padding: 10px 20px; margin: 10px; border: none; border-radius: 5px;">Login</button>
+  </a>
+
+  <a href="register.html">
+    <button style="background-color: #0047AB; color: white; padding: 10px 20px; margin: 10px; border: none; border-radius: 5px;">Register</button>
+  </a>
+
+  <a href="create-event.html">
+    <button style="background-color: #0047AB; color: white; padding: 10px 20px; margin: 10px; border: none; border-radius: 5px;">Create Event</button>
+  </a>
+</div>
+
+  
+
+  <section class="hero">
+    <h1>Plan and Discover Events Effortlessly</h1>
+    <p>Experience seamless event creation, registration, and participation</p>
+  <a href="register.html">
+  <button style="padding: 12px 24px; background-color: #0047AB; color: white; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">
+    Get Started
+  </button>
+</a><section style="background-color: white; padding: 2rem;">
+  <h2 style="color: #007bff; font-size: 2rem; margin-bottom: 1.5rem;">Upcoming Events</h2>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: flex-start;">
+
+    <div style="flex: 1 1 300px; background: #fff; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); padding: 1.5rem;">
+      <h3 style="margin: 0; font-size: 1.3rem; color: #333;">Tech Connect 2025</h3>
+      <p style="color: #666; margin: 0.5rem 0;">Lagos, August 18</p>
+      <p style="font-size: 0.9rem; color: #555;">Connect with tech leaders, developers, and startups across Africa.</p>
+      <a href="register-event.html" style="margin-top: 1rem; display: inline-block; background-color: #0056b3; color: white; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: 500;">View Details</a>
+    </div>
+
+    <div style="flex: 1 1 300px; background: #fff; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); padding: 1.5rem;">
+      <h3 style="margin: 0; font-size: 1.3rem; color: #333;">Design Fest</h3>
+      <p style="color: #666; margin: 0.5rem 0;">Abuja, September 3</p>
+      <p style="font-size: 0.9rem; color: #555;">A celebration of creativity and digital design for artists and designers.</p>
+      <a href="register-event.html" style="margin-top: 1rem; display: inline-block; background-color: #0056b3; color: white; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: 500;">View Details</a>
+    </div>
+
+    <div style="flex: 1 1 300px; background: #fff; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); padding: 1.5rem;">
+      <h3 style="margin: 0; font-size: 1.3rem; color: #333;">Startup Meet</h3>
+      <p style="color: #666; margin: 0.5rem 0;">Port Harcourt, October 12</p>
+      <p style="font-size: 0.9rem; color: #555;">Pitch ideas, meet investors, and learn how to grow your startup.</p>
+      <a href="register-event.html" style="margin-top: 1rem; display: inline-block; background-color: #0056b3; color: white; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: 500;">View Details</a>
+    </div>
+
+    <div style="flex: 1 1 300px; background: #fff; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.08); padding: 1.5rem;">
+      <h3 style="margin: 0; font-size: 1.3rem; color: #333;">Youth Empowerment Summit</h3>
+      <p style="color: #666; margin: 0.5rem 0;">Enugu, November 21</p>
+      <p style="font-size: 0.9rem; color: #555;">Empowering youth with skills in leadership, tech, and entrepreneurship.</p>
+      <a href="register-event.html" style="margin-top: 1rem; display: inline-block; background-color: #0056b3; color: white; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: 500;">View Details</a>
+    </div>
+
+
+
+</body>
+</html>
+
+<footer style="background-color: #fffff; color: white; text-align: center; padding: 1.5rem 1rem; margin-top: 3rem;">
+  <p style="margin: 0; font-size: 1rem;">&copy; 2025 EventEase. All rights reserved. 
+</footer>
+
